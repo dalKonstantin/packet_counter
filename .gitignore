@@ -1,0 +1,3 @@
+build/*
+src/vmlinux.h
+src/xdp_counter.bpf.o
